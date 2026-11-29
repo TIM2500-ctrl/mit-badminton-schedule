@@ -1,6 +1,6 @@
 {
   "source": "https://east.mymazevo.com/calendar?code=RXphMEplcUJrNXhtelI0WitsVXJMK1Q5YmpWaTlJQkprZmYwVVhsOW94cm92aDJGcWNFYklMUzNtZ1h5Qmg2UnMwS2tCU0dBa1ZlMEZ0azNmbHptdUdYbGgvZW90MXExVWR2dXVJN1ovK3BoQm9uR0pndkpuMmU1bnp1bm5CcmM",
-  "generatedAt": "2026-11-29T02:34:45.489Z",
+  "generatedAt": "2026-11-29T10:55:50.944Z",
   "schedule": [
     {
       "date": "2026-11-29",
@@ -52,16 +52,16 @@
       "date": "2026-12-01",
       "sessions": [
         {
-          "time": "6:00 AM - 2:30 PM",
-          "court": "du Pont Court 2",
-          "type": "dedicated",
-          "sourceText": "6:00 AM- 2:30 PM du Pont (W31/32) - Du Pont Court 2 Open Rec - Badminton"
-        },
-        {
           "time": "6:00 AM - 10:00 AM",
           "court": "Rockwell North Court",
           "type": "dedicated",
           "sourceText": "6:00 AM- 10:00 AM Rockwell (W33) - North Court Open Rec - Badminton"
+        },
+        {
+          "time": "6:00 AM - 2:30 PM",
+          "court": "du Pont Court 2",
+          "type": "dedicated",
+          "sourceText": "6:00 AM- 2:30 PM du Pont (W31/32) - Du Pont Court 2 Open Rec - Badminton"
         },
         {
           "time": "8:00 PM - 11:00 PM",
@@ -103,16 +103,16 @@
       "date": "2026-12-04",
       "sessions": [
         {
-          "time": "6:00 AM - 3:00 PM",
-          "court": "du Pont Court 1",
-          "type": "dedicated",
-          "sourceText": "6:00 AM- 3:00 PM du Pont (W31/32) - Du Pont Court 1 Open Rec - Badminton"
-        },
-        {
           "time": "6:00 AM - 12:00 PM",
           "court": "Rockwell North Court",
           "type": "dedicated",
           "sourceText": "6:00 AM- 12:00 PM Rockwell (W33) - North Court Open Rec - Badminton"
+        },
+        {
+          "time": "6:00 AM - 3:00 PM",
+          "court": "du Pont Court 1",
+          "type": "dedicated",
+          "sourceText": "6:00 AM- 3:00 PM du Pont (W31/32) - Du Pont Court 1 Open Rec - Badminton"
         }
       ]
     },
@@ -130,6 +130,23 @@
           "court": "Rockwell North Court",
           "type": "dedicated",
           "sourceText": "4:00 PM- 7:00 PM Rockwell (W33) - North Court Open Rec - Badminton"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "sessions": [
+        {
+          "time": "9:00 AM - 3:00 PM",
+          "court": "du Pont Court 1",
+          "type": "dedicated",
+          "sourceText": "9:00 AM- 3:00 PM du Pont (W31/32) - Du Pont Court 1 Open Rec - Badminton"
+        },
+        {
+          "time": "5:30 PM - 11:00 PM",
+          "court": "du Pont Court 1",
+          "type": "dedicated",
+          "sourceText": "5:30 PM- 11:00 PM du Pont (W31/32) - Du Pont Court 1 Open Rec - Badminton"
         }
       ]
     }
