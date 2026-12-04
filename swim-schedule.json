@@ -1,18 +1,18 @@
 {
   "source": "https://www.mitrecsports.com/pool-schedule-z/?week=1 | https://www.mitrecsports.com/pool-schedule-z/?week=2 | https://www.mitrecsports.com/pool-schedule-aw/?week=1 | https://www.mitrecsports.com/pool-schedule-aw/?week=2",
-  "generatedAt": "2026-12-04T08:16:24.809Z",
+  "generatedAt": "2026-12-04T17:05:32.189Z",
   "schedule": [
     {
       "date": "2026-12-04",
       "sessions": [
         {
-          "time": "1:30 PM - 9 PM",
+          "time": "3:30 PM - 9 PM",
           "court": "Alumni Lap Pool",
           "type": "open",
           "sourceText": "Alumni/Wang Center Alumni Lap Pool Open Rec Swim"
         },
         {
-          "time": "1:30 PM - 9 PM",
+          "time": "3:30 PM - 9 PM",
           "court": "Alumni Teaching Pool",
           "type": "open",
           "sourceText": "Alumni/Wang Center Alumni Teaching Pool Open Rec Swim"
@@ -31,12 +31,6 @@
         },
         {
           "time": "6 AM - 7:45 AM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
-        },
-        {
-          "time": "3 PM - 4:30 PM",
           "court": "Z Center Dive Well",
           "type": "open",
           "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
