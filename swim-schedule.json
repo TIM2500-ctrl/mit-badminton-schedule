@@ -1,27 +1,15 @@
 {
   "source": "https://www.mitrecsports.com/pool-schedule-z/?week=1 | https://www.mitrecsports.com/pool-schedule-z/?week=2 | https://www.mitrecsports.com/pool-schedule-aw/?week=1 | https://www.mitrecsports.com/pool-schedule-aw/?week=2",
-  "generatedAt": "2026-12-19T13:05:13.336Z",
+  "generatedAt": "2026-12-19T17:32:53.834Z",
   "schedule": [
     {
       "date": "2026-12-19",
       "sessions": [
         {
           "time": "7 AM - 9 PM",
-          "court": "Z Center Competition Pool",
+          "court": "Z Center Long Course",
           "type": "open",
-          "sourceText": "Z Center Z Center Competition Pool Open Rec Swim"
-        },
-        {
-          "time": "7 AM - 11 AM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
-        },
-        {
-          "time": "2 PM - 9 PM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
+          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
         },
         {
           "time": "7 AM - 9 PM",
@@ -35,19 +23,13 @@
       "date": "2026-12-20",
       "sessions": [
         {
-          "time": "9 AM - 11 PM",
-          "court": "Z Center Competition Pool",
+          "time": "9 AM - 9 PM",
+          "court": "Z Center Long Course",
           "type": "open",
-          "sourceText": "Z Center Z Center Competition Pool Open Rec Swim"
+          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
         },
         {
-          "time": "9 AM - 11 PM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
-        },
-        {
-          "time": "9 AM - 11 PM",
+          "time": "9 AM - 9 PM",
           "court": "Z Center Teaching Pool",
           "type": "open",
           "sourceText": "Z Center Z Center Teaching Pool Open Rec Swim"
@@ -59,15 +41,9 @@
       "sessions": [
         {
           "time": "9 AM - 4 PM",
-          "court": "Z Center Competition Pool",
+          "court": "Z Center Long Course",
           "type": "open",
-          "sourceText": "Z Center Z Center Competition Pool Open Rec Swim"
-        },
-        {
-          "time": "9 AM - 4 PM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
+          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
         },
         {
           "time": "9 AM - 4 PM",
@@ -82,15 +58,9 @@
       "sessions": [
         {
           "time": "9 AM - 4 PM",
-          "court": "Z Center Competition Pool",
+          "court": "Z Center Long Course",
           "type": "open",
-          "sourceText": "Z Center Z Center Competition Pool Open Rec Swim"
-        },
-        {
-          "time": "9 AM - 4 PM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
+          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
         },
         {
           "time": "9 AM - 4 PM",
@@ -105,15 +75,9 @@
       "sessions": [
         {
           "time": "9 AM - 4 PM",
-          "court": "Z Center Competition Pool",
+          "court": "Z Center Long Course",
           "type": "open",
-          "sourceText": "Z Center Z Center Competition Pool Open Rec Swim"
-        },
-        {
-          "time": "9 AM - 4 PM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
+          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
         },
         {
           "time": "9 AM - 4 PM",
@@ -128,15 +92,9 @@
       "sessions": [
         {
           "time": "9 AM - 4 PM",
-          "court": "Z Center Competition Pool",
+          "court": "Z Center Long Course",
           "type": "open",
-          "sourceText": "Z Center Z Center Competition Pool Open Rec Swim"
-        },
-        {
-          "time": "9 AM - 4 PM",
-          "court": "Z Center Dive Well",
-          "type": "open",
-          "sourceText": "Z Center Z Center Dive Well Open Rec Swim"
+          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
         },
         {
           "time": "9 AM - 4 PM",
