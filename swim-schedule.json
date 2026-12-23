@@ -1,24 +1,7 @@
 {
   "source": "https://www.mitrecsports.com/pool-schedule-z/?week=1 | https://www.mitrecsports.com/pool-schedule-z/?week=2 | https://www.mitrecsports.com/pool-schedule-aw/?week=1 | https://www.mitrecsports.com/pool-schedule-aw/?week=2",
-  "generatedAt": "2026-12-23T03:22:45.521Z",
+  "generatedAt": "2026-12-23T10:46:27.346Z",
   "schedule": [
-    {
-      "date": "2026-12-22",
-      "sessions": [
-        {
-          "time": "9 AM - 4 PM",
-          "court": "Z Center Long Course",
-          "type": "open",
-          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
-        },
-        {
-          "time": "9 AM - 4 PM",
-          "court": "Z Center Teaching Pool",
-          "type": "open",
-          "sourceText": "Z Center Z Center Teaching Pool Open Rec Swim"
-        }
-      ]
-    },
     {
       "date": "2026-12-23",
       "sessions": [
@@ -95,6 +78,23 @@
     },
     {
       "date": "2026-12-29",
+      "sessions": [
+        {
+          "time": "9 AM - 4 PM",
+          "court": "Z Center Long Course",
+          "type": "open",
+          "sourceText": "Z Center Z Center Long Course Open Rec Swim"
+        },
+        {
+          "time": "9 AM - 4 PM",
+          "court": "Z Center Teaching Pool",
+          "type": "open",
+          "sourceText": "Z Center Z Center Teaching Pool Open Rec Swim"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
       "sessions": [
         {
           "time": "9 AM - 4 PM",
